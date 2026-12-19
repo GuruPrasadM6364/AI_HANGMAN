@@ -2,8 +2,7 @@
 
 An interactive **Reverse-Hangman** game where you pick the secret word and an AI agent deduces it using **Bayesian probability updates** combined with real-time natural-language reasoning powered by **Groq (`Llama 3.3 70B`)**.
 
-🚀 **Live Demo:** [YOUR_HANGMAN_STREAMLIT_URL](YOUR_HANGMAN_STREAMLIT_URL)
-
+🚀 **Live Demo:** https://aihangman-project.streamlit.app 
 ---
 
 ## ✨ Key Features
